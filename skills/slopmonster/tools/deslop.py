@@ -67,7 +67,7 @@ _WORD_INFLECTIONS = {
     'unlock the power': r'unlock(?:s|ed|ing) the power',  # Extend only this phrase.
     'buckle up': r'buckl(?:es|ed|ing) up',    # Extend the phrase's verb.
     'the secret sauce': r'the secret sauces',  # Extend the phrase's noun plural.
-    'level up': r'level(?:s|led|ed|ling|ing) up',  # Extend both regional spellings.
+    'level up': r'(?<!\d )(?<!one )(?<!two )(?<!three )(?<!four )(?<!five )(?<!six )(?<!several )(?<!many )level(?:s|led|ed|ling|ing) up',  # Not a quantity of levels (folder depth, a hierarchy).  # Extend both regional spellings.
 }
 
 

@@ -42,7 +42,6 @@ Treat a deslop score below 5 as a list of candidates for judgecheck to rule on. 
 - A broadened guard needs a before-and-after delta over the same fixed corpus, never a verdict alone. Print per-entry counts under "before" and "after" labels.
 - Check the delta tool too. For a change that only adds word forms, the after count can never be lower than the before count. If it is, look for swapped labels or another bug in the tool first.
 - Write the artifact before the risky work, so a failed run leaves the draft behind.
-- The "level up" vocabulary rule can fire on the literal phrase "N levels up", for example when describing folder depth. Reword the sentence instead of arguing with the rule.
 
 Always re-run both checks on the returned copy. Before editing, establish the reader, the format, and the purpose.
 

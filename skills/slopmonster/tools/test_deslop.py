@@ -39,6 +39,10 @@ for w in VOCAB:
 for w in VOCAB_EXACT:
     check(f'exact form "{w}"', 'vocab' in groups(f'We {w} things.'), 'not detected')
 
+# A quantity of levels (folder depth) is not the marketing phrase.
+check('levels up after a number', 'vocab' not in groups('Go three levels up to find the root.'), 'false positive')
+check('levels up as a verb phrase still fires', 'vocab' in groups('Acme levels up your workflow.'), 'missed')
+
 # ── inflections fire too: the gap that made the tool half-blind ─────────────
 for w in ('elevates', 'unlocks', 'empowers', 'streamlines', 'leverages',
           'harnessing', 'revolutionizes', 'innovation', 'transformational'):
