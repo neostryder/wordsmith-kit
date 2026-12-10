@@ -1,0 +1,29 @@
+[
+  {
+    "role": "drafter",
+    "recommended": "claude-opus-5-5",
+    "provider": "Anthropic API",
+    "reviewed": "2026-12-09",
+    "why": "Use a high-capability writer for drafts and complete rewrites from the same facts.",
+    "alternatives": ["A writer that preserves facts and follows the same brief"],
+    "swap_when": "Replace it when another writer preserves facts and clears the gate as often at a lower cost."
+  },
+  {
+    "role": "judge",
+    "recommended": "jev-preview",
+    "provider": "TypeSafe",
+    "reviewed": "2026-12-09",
+    "why": "The hosted judge returns typed answers for the semantic gate.",
+    "alternatives": ["A small, fast model that returns reliable JSON through the openai-compatible adapter", "A local model for private text"],
+    "swap_when": "Replace it when a faster or cheaper judge agrees with editors on the same review samples."
+  },
+  {
+    "role": "second_reviewer",
+    "recommended": "gpt-6.2-astra",
+    "provider": "OpenAI API",
+    "reviewed": "2026-12-09",
+    "why": "A strong model from a different family can give the draft a fresh read.",
+    "alternatives": ["Any strong model from a different family than the drafter"],
+    "swap_when": "Replace it when the drafter switches to this family or another reviewer makes better edits on the same drafts."
+  }
+]

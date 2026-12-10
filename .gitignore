@@ -1,0 +1,14 @@
+*.local.json
+judge.local.json
+.env*
+!.env.example
+!.env.*.example
+__pycache__/
+*.py[cod]
+.cache/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+_tmp/
+scratch/
+.scratch/
